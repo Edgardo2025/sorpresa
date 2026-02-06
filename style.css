@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at top, #ff9a9e, #fad0c4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 40px 50px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  animation: fadeIn 1s ease;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #fff;
+  position: relative;
+}
+
+.subtitle {
+  color: #fff;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.buttons {
+  display: flex;
+  gap: 40px;    
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  position: relative;
+}
+
+button {
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;  
+  gap: 30px;
+  
+}
+
+#yesBtn {
+     position: absolute;
+  background: #ff4d6d;
+  color: white;
+  z-index: 2;
+  transform: translateX(-70px);
+}
+
+#noBtn {
+    position: absolute;
+  background: #555;
+  color: white;
+  transform: translateX(70px);
+   transition: left 0.12s ease, top 0.12s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.result {
+  display: none;
+  margin-top: 30px;
+}
+
+.result h2 {
+  color: #fff;
+}
+
+.result p {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+/* 💘 Corazones */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 24px;
+  animation: floatUp 3s linear forwards;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-120vh) scale(1.5);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
